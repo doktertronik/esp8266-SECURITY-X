@@ -4,14 +4,14 @@ WIRING DIAGRAM
 <img width="1062" height="738" alt="wiring" src="https://github.com/user-attachments/assets/3b50828d-4337-48d4-a81f-65096791bb2d" />  
 
 🔌 Pin Mapping (default):   
-OLED SDA    	4     	D2  
-OLED SCL    	5     	D1  
-LED         	2	      D4 (built-in)  
-BTN UP      	12    	D6  
-BTN DOWN    	13	    D7  
-BTN LEFT	    14	    D5  
-BTN RIGHT	    0     	D3  
-BTN OK	      15	    D8 (pin D8 is in parallel with a 10K resistor to GND, and the other button pin is connected to 3.3V)  
+OLED SDA - GPIO4 - D2  
+OLED SCL - GPIO5 - D1  
+LED - GPIO2 - D4 (built-in)  
+BTN UP - GPIO12 - D6  
+BTN DOWN - GPIO13 - D7  
+BTN LEFT - GPIO14 - D5  
+BTN RIGHT - GPIO0 - D3  
+BTN OK - GPIO15 - D8 (pin D8 is in parallel with a 10K resistor to GND, and the other button pin is connected to 3.3V)  
 
 IMAGE :  
 <img width="4160" height="3120" alt="IMG" src="https://github.com/user-attachments/assets/f203fb83-de65-40a2-b696-fc5962ae0d91" />  

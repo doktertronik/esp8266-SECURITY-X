@@ -3,8 +3,7 @@ Tools for Wi-Fi network penetration testing (use only on your own network or on 
 WIRING DIAGRAM  
 <img width="1062" height="738" alt="wiring" src="https://github.com/user-attachments/assets/3b50828d-4337-48d4-a81f-65096791bb2d" />  
 
-🔌 Pin Mapping (default)
-Fungsi	    GPIO     	NodeMCU  
+🔌 Pin Mapping (default):   
 OLED SDA    	4     	D2  
 OLED SCL    	5     	D1  
 LED         	2	      D4 (built-in)  

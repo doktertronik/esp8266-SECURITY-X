@@ -2,7 +2,7 @@
 Tools for Wi-Fi network penetration testing (use only on your own network or on networks for which you have written permission to use such tools)  
 WIRING DIAGRAM  
 <img width="1062" height="738" alt="wiring" src="https://github.com/user-attachments/assets/3b50828d-4337-48d4-a81f-65096791bb2d" />  
-
+  
 🔌 Pin Mapping (default):   
 OLED SDA - GPIO4 - D2  
 OLED SCL - GPIO5 - D1  
@@ -12,19 +12,23 @@ BTN DOWN - GPIO13 - D7
 BTN LEFT - GPIO14 - D5  
 BTN RIGHT - GPIO0 - D3  
 BTN OK - GPIO15 - D8 (pin D8 is in parallel with a 10K resistor to GND, and the other button pin is connected to 3.3V)  
-
-IMAGE :  
+  
+IMAGE : 
+  
 <img width="4160" height="3120" alt="IMG" src="https://github.com/user-attachments/assets/f203fb83-de65-40a2-b696-fc5962ae0d91" />  
-
+  
 SCREENSHOT :  
-<img width="720" height="1600" alt="Screenshot_1" src="https://github.com/user-attachments/assets/caf1318e-dfb7-4bf7-b914-a6407239851f" />  
-<img width="720" height="1600" alt="Screenshot_2" src="https://github.com/user-attachments/assets/bae941d7-379c-4f78-84aa-a0d1a335b103" />  
-<img width="720" height="1600" alt="Screenshot_3" src="https://github.com/user-attachments/assets/77d9e97e-45f8-42c5-b286-a71183242a24" />  
-<img width="720" height="1600" alt="Screenshot_4" src="https://github.com/user-attachments/assets/e046279f-5bea-4538-864b-42d98cbd347c" />  
+  
+<img width="720" height="1600" alt="Screenshot_1" src="https://github.com/user-attachments/assets/caf1318e-dfb7-4bf7-b914-a6407239851f" />    
+<img width="720" height="1600" alt="Screenshot_2" src="https://github.com/user-attachments/assets/bae941d7-379c-4f78-84aa-a0d1a335b103" />    
+<img width="720" height="1600" alt="Screenshot_3" src="https://github.com/user-attachments/assets/77d9e97e-45f8-42c5-b286-a71183242a24" />    
+<img width="720" height="1600" alt="Screenshot_4" src="https://github.com/user-attachments/assets/e046279f-5bea-4538-864b-42d98cbd347c" />    
 DEFAULT LOGIN :  
 Username : doktertronik  
 Password : security123        
 
+
+ 
 🙏 Acknowledgments
 This project would not exist without the work and research of the incredible developers in the WiFi security community:
 
@@ -53,3 +57,5 @@ This project would not exist without the work and research of the incredible dev
 
 - Users are solely responsible for their own actions.
 
+  
+https://t.me/@dokter_tronik

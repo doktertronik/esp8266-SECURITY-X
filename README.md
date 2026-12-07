@@ -1,5 +1,5 @@
-# esp8266-SECURITY-X
-Tools for Wi-Fi network penetration testing (use only on your own network or on networks for which you have written permission to use such tools)
+# esp8266-SECURITY-X  
+Tools for Wi-Fi network penetration testing (use only on your own network or on networks for which you have written permission to use such tools)  
 WIRING DIAGRAM  
 <img width="1062" height="738" alt="wiring" src="https://github.com/user-attachments/assets/3b50828d-4337-48d4-a81f-65096791bb2d" />  
 
@@ -36,11 +36,11 @@ This project would not exist without the work and research of the incredible dev
 
 - Adafruit — for the SSD1306 & GFX libraries
 
-- The GitHub community — everyone who has shared code, reported issues, and provided solutions
+- The GitHub community — everyone who has shared code, reported issues, and provided solutions  
 
-** "Standing on the shoulders of giants" — this project is the result of learning from the community's documentation and open-source code. Respect to all the original contributors.
+** "Standing on the shoulders of giants" — this project is the result of learning from the community's documentation and open-source code. Respect to all the original contributors.  
 
-📜 License & Ethics
+📜 License & Ethics  
 - The code is provided for research and educational purposes.
 
 - Do not use it to disrupt networks without authorization.

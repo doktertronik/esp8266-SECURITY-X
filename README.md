@@ -23,6 +23,8 @@ SCREENSHOT :
 <img width="720" height="1600" alt="Screenshot_2" src="https://github.com/user-attachments/assets/bae941d7-379c-4f78-84aa-a0d1a335b103" />    
 <img width="720" height="1600" alt="Screenshot_3" src="https://github.com/user-attachments/assets/77d9e97e-45f8-42c5-b286-a71183242a24" />    
 <img width="720" height="1600" alt="Screenshot_4" src="https://github.com/user-attachments/assets/e046279f-5bea-4538-864b-42d98cbd347c" />    
+
+
 DEFAULT LOGIN :  
 Username : doktertronik  
 Password : security123        
@@ -39,8 +41,6 @@ This project would not exist without the work and research of the incredible dev
 - The ESP8266 Arduino Core developers — for supporting `wifi_send_pkt_freedom`, `wifi_set_promiscuous_rx_cb`, and low-level radio APIs
 
 - Contributors to lwIP2 & NAPT — for the NAT implementation on the ESP8266 that enables "Xtender" mode
-
-- Adafruit — for the SSD1306 & GFX libraries
 
 - The GitHub community — everyone who has shared code, reported issues, and provided solutions  
 
